@@ -1,0 +1,198 @@
+/* Remove margens padrão do navegador */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Página inteira */
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #ff758c,
+        #ff7eb3
+    );
+
+    overflow: hidden;
+}
+
+
+/* Área principal */
+.container {
+    width: 100%;
+    max-width: 420px;
+}
+
+
+/* Cartão */
+.card {
+    width: 100%;
+
+    padding: 40px 25px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Coração */
+.coracao {
+    font-size: 55px;
+
+    margin-bottom: 15px;
+
+    animation: pulsar 1.5s infinite;
+}
+
+
+.coracao.grande {
+    font-size: 80px;
+}
+
+
+/* Título */
+h1 {
+    color: #333;
+
+    font-size: 25px;
+
+    margin-bottom: 25px;
+}
+
+
+/* Pergunta */
+.pergunta {
+    color: #555;
+
+    font-size: 21px;
+
+    font-weight: bold;
+
+    margin-bottom: 30px;
+}
+
+
+/* Área dos botões */
+.botoes {
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 15px;
+
+    min-height: 60px;
+}
+
+
+/* Botões */
+button {
+    border: none;
+
+    border-radius: 12px;
+
+    padding: 14px 25px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: transform 0.2s ease;
+}
+
+
+/* Botão SIM */
+#sim {
+    color: white;
+
+    background: #ff4d6d;
+
+    box-shadow: 0 5px 15px rgba(255, 77, 109, 0.4);
+}
+
+
+#sim:active {
+    transform: scale(0.92);
+}
+
+
+/* Botão NÃO */
+#nao {
+    color: #333;
+
+    background: #eeeeee;
+
+    position: relative;
+
+    transition:
+        left 0.15s ease,
+        top 0.15s ease;
+}
+
+
+/* Tela de resposta */
+.escondido {
+    display: none;
+}
+
+
+/* Texto da segunda tela */
+#resposta p {
+    color: #555;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+
+#resposta .final {
+    color: #ff4d6d;
+
+    font-size: 21px;
+
+    font-weight: bold;
+}
+
+
+/* Animação do coração */
+@keyframes pulsar {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
