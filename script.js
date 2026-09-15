@@ -6,7 +6,7 @@ const resposta = document.getElementById("resposta");
 
 
 // ==========================================
-// BOTÃO "SIM"
+// BOTÃO SIM
 // ==========================================
 
 botaoSim.addEventListener("click", function () {
@@ -21,7 +21,7 @@ botaoSim.addEventListener("click", function () {
 
 
 // ==========================================
-// BOTÃO "NÃO"
+// BOTÃO NÃO
 // ==========================================
 
 function fugirDoBotao() {
@@ -33,9 +33,9 @@ function fugirDoBotao() {
     const alturaBotao = botaoNao.offsetHeight;
 
     /*
-     * Mantém o botão dentro da tela.
+     * Mantem o botão dentro da tela.
      *
-     * O "20" é uma margem para ele não
+     * O 20 é uma margem para ele não
      * ficar grudado na borda.
      */
 
