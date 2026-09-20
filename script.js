@@ -6,7 +6,7 @@ const resposta = document.getElementById("resposta");
 
 
 // ==========================================
-// BOTÃO SIM
+// BOTAO SIM (1.1)
 // ==========================================
 
 botaoSim.addEventListener("click", function () {
@@ -21,7 +21,7 @@ botaoSim.addEventListener("click", function () {
 
 
 // ==========================================
-// BOTÃO NÃO
+// BOTAO NÃO (1.1)
 // ==========================================
 
 function fugirDoBotao() {
