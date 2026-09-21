@@ -1,4 +1,4 @@
-/* Remove margens padrão do navegador */
+/* Remove margens padrao do navegador */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -29,14 +29,14 @@ body {
 }
 
 
-/* Área principal */
+/* area principal */
 .container {
     width: 100%;
     max-width: 420px;
 }
 
 
-/* Cartão */
+/* Cartao */
 .card {
     width: 100%;
 
@@ -53,7 +53,7 @@ body {
 }
 
 
-/* Coração */
+/* Coraçao */
 .coracao {
     font-size: 55px;
 
@@ -68,7 +68,7 @@ body {
 }
 
 
-/* Título */
+/* Titulo */
 h1 {
     color: #333;
 
@@ -90,7 +90,7 @@ h1 {
 }
 
 
-/* Área dos botões */
+/* Area dos botoes */
 .botoes {
     position: relative;
 
@@ -106,7 +106,7 @@ h1 {
 }
 
 
-/* Botões */
+/* Botoes */
 button {
     border: none;
 
@@ -124,7 +124,7 @@ button {
 }
 
 
-/* Botão SIM */
+/* Botao SIM */
 #sim {
     color: white;
 
@@ -139,7 +139,7 @@ button {
 }
 
 
-/* Botão NÃO */
+/* Botão NAO */
 #nao {
     color: #333;
 
@@ -180,7 +180,7 @@ button {
 }
 
 
-/* Animação do coração */
+/* Animação do coraçao */
 @keyframes pulsar {
 
     0% {
