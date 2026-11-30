@@ -1,61 +1,43 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-
-    <!-- Espero que rode no celular -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Eu Te Amo</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Me responda.</title>
+  <meta name="theme-color" content="#ff5e8a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
 
-    <main class="container">
+  <main class="card" id="card">
+    <!-- Tela da pergunta -->
+    <section id="question" class="screen">
+      <div class="emoji">💌</div>
+      <h1>Aceita namorar comigo, <span class="name">Ysabelly</span>?</h1>
 
-        <!-- Tela inicial -->
-        <section id="pergunta" class="card">
+      <div class="buttons" id="buttons">
+        <button id="yes" class="btn btn-yes">Sim</button>
+        <button id="no" class="btn btn-no">Não</button>
+      </div>
 
-            <div class="coracao">❤️</div>
+      <p class="hint" id="hint"></p>
+    </section>
 
-            <h1>Tenho uma pergunta para você...</h1>
+    <!-- Tela da resposta "Sim" -->
+    <section id="answer" class="screen hidden">
+      <div class="emoji big">🥰</div>
+      <h1 class="yay">Eu sabia que você ia aceitar.</h1>
+      <p class="sub">Você acabou de fazer de mim a pessoa mais feliz do mundo. Eu te amo, Ysa.</p>
+    </section>
+  </main>
 
-            <p class="pergunta">
-                Você aceita namorar comigo Agatha?
-            </p>
-
-            <div class="botoes">
-                <button id="sim">Sim</button>
-
-                <button id="nao">Não</button>
-            </div>
-
-        </section>
-
-
-        <!-- Tela que aparece depois do SIM -->
-        <section id="resposta" class="card escondido">
-
-            <div class="coracao grande">💖</div>
-
-            <h1>CASA COMIGO 😭❤️</h1>
-
-            <p>
-                Você acabou de deixar minha vida
-                extremamente feliz.
-            </p>
-
-            <p class="final">
-                Eu te amo MUITO, Agatha. ❤️
-            </p>
-
-        </section>
-
-    </main>
-
-    <script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 </html>
